@@ -1,0 +1,22 @@
+{
+  "name": "throttle_api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "start": "node server.ts",
+    "typecheck": "tsc",
+    "tests/throughput": "node tests/throughput.ts",
+    "tests/configtest": "node tests/configtest.ts",
+    "ratelimittest": "node tests/ratelimittest.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
